@@ -1,6 +1,4 @@
 pandas
-datetime
-random
 smtplib
 ssl
 email.message
