@@ -15,8 +15,8 @@ send_letter = None
 # 1. Replace with your 'Ethereal' or 'Mailtrap' sandbox credentials
 SMTP_HOST = "smtp.ethereal.email"  # or "sandbox.smtp.mailtrap.io"
 SMTP_PORT = 587
-SMTP_USER = "giles52@ethereal.email"
-SMTP_PASS = "kxuenS763M4xMyWqXZ"
+SMTP_USER = os.environ.get("MY_EMAIL")
+SMTP_PASS = os.environ.get("MY_PASSWORD")
 
 # 2. Build a properly formatted multipart message
 msg = EmailMessage()
