@@ -1,4 +1,2 @@
 pandas
-smtplib
-ssl
 email.message
